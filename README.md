@@ -92,8 +92,8 @@ To run the analyzer, open your terminal or command prompt, navigate to your proj
 ## 📊 Example Output
 
 ```
-[ALERT] Potential port scan from 192.168.1.100 (ports: 25)
-[ALERT] High packet rate from 192.168.1.100 (250 packets)
+[ALERT] Potential port scan from 127.0.0.1 (ports: 25)
+[ALERT] High packet rate from 127.0.0.1 (250 packets)
 
 === Summary ===
 +----------------+----------+
